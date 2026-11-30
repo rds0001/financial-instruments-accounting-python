@@ -1,5 +1,11 @@
 # Changes
 
+## 1.0.1 — 2026-11-30
+
+Update PyYAML from 6.0.3 to 6.0.4, including its fix for excessive CPU and
+memory use when processing specially crafted YAML merge keys.
+Accounting calculations, public APIs and bundled reference data are unchanged.
+
 ## 1.0.0 — 2026-09-21
 
 Standalone Apache-2.0 financial-instruments-accounting Python library with granular

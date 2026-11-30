@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "financial-instruments-accounting"
-version = "1.0.0"
+version = "1.0.1"
 description = "Auditable financial instrument accounting calculations and reference workflows"
 readme = "README.md"
 requires-python = ">=3.10"

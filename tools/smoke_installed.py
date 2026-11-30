@@ -25,8 +25,8 @@ def main() -> None:
     args = parser.parse_args()
     workspace = args.workspace.resolve()
 
-    assert version("financial-instruments-accounting") == "1.0.0"
-    assert fae.__version__ == "1.0.0"
+    assert version("financial-instruments-accounting") == "1.0.1"
+    assert fae.__version__ == "1.0.1"
     if args.forbid_prefix:
         module_path = Path(fae.__file__).resolve()
         assert not module_path.is_relative_to(args.forbid_prefix.resolve()), module_path
