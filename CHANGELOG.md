@@ -1,5 +1,11 @@
 # Changes
 
+## 1.0.2 — 2026-12-21
+
+Update PyYAML from 6.0.4 to 6.0.5 to fix YAML merge key regressions and limit
+base-60 integer parsing (CVE-2026-142207).
+Accounting calculations, public APIs and bundled reference data are unchanged.
+
 ## 1.0.1 — 2026-11-30
 
 Update PyYAML from 6.0.3 to 6.0.4, including its fix for excessive CPU and

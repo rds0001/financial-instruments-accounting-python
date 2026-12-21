@@ -9,7 +9,7 @@ from email.parser import BytesParser
 from pathlib import Path, PurePosixPath
 
 DIST_NAME = "financial-instruments-accounting"
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 PACKAGE = "financial_accounting_engine"
 
 
